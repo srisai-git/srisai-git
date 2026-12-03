@@ -1,4 +1,3 @@
-
 <h1 align="center">Hi, I'm Sri Sai</h1>
 <h3 align="center">AI & Data Science Student</h3>
 
@@ -15,7 +14,7 @@
 
 I'm **Sri Sai**, an AI & Data Science student interested in building practical software, exploring machine learning, and developing useful applications.
 
-- Currently building **FocusFlow**, a productivity-focused Android application.
+- Currently building **FocusFlow**, a productivity-focused Android application and web companion.
 - Interested in **Artificial Intelligence, Data Science, Android development, and backend systems**.
 - Learning by building projects and experimenting with new technologies.
 - Focused on writing useful, maintainable code and continuously improving my skills.
@@ -25,6 +24,7 @@ I'm **Sri Sai**, an AI & Data Science student interested in building practical s
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
   <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio" />
@@ -39,6 +39,11 @@ I'm **Sri Sai**, an AI & Data Science student interested in building practical s
 A productivity-focused Android application designed around study sessions, subjects, schedules, and consistency tracking.
 
 **Tech:** Kotlin · Android Studio
+
+### [Flow Web — Web application](https://github.com/srisai-git/FocusFlow_Web)
+A minimalist web companion for the Flow productivity app built for focus sessions, task management, and consistency tracking.
+
+**Tech:** React · Web development
 
 ### [Flow Backend](https://github.com/srisai-git/flow-backend)
 Backend development for the Flow / FocusFlow application.
